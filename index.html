@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks - Todo Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and achieve your goals!</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Add Task Section -->
+        <section>
+            <h2>Add a New Task</h2>
+
+            <form action="#" method="get">
+
+                <div>
+                    <label for="task-title">Task Title:</label>
+                    <input
+                        type="text"
+                        id="task-title"
+                        name="task-title"
+                        placeholder="Enter your task"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="due-date">Due Date:</label>
+                    <input
+                        type="date"
+                        id="due-date"
+                        name="due-date"
+                    >
+                </div>
+
+                <div>
+                    <label for="priority">Priority:</label>
+
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+
+                <button type="button">Add Task</button>
+
+            </form>
+        </section>
+
+        <!-- Task Filter Section -->
+        <section>
+            <h2>My Tasks</h2>
+
+            <div>
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </div>
+
+            <!-- Task List -->
+            <ul>
+
+                <!-- Task 1 -->
+                <li>
+                    <input type="checkbox" id="task1">
+                    <label for="task1">
+                        Complete HTML Assignment
+                    </label>
+
+                    <span>High Priority</span>
+                    <span>Due: 2026-12-27</span>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <!-- Task 2 -->
+                <li>
+                    <input type="checkbox" id="task2">
+                    <label for="task2">
+                        Learn CSS Basics
+                    </label>
+
+                    <span>Medium Priority</span>
+                    <span>Due: 2026-12-28</span>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <!-- Task 3 -->
+                <li>
+                    <input type="checkbox" id="task3" checked>
+                    <label for="task3">
+                        Complete JavaScript Practice
+                    </label>
+
+                    <span>Low Priority</span>
+                    <span>Due: 2026-12-29</span>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <!-- Task 4 -->
+                <li>
+                    <input type="checkbox" id="task4">
+                    <label for="task4">
+                        Prepare Project Documentation
+                    </label>
+
+                    <span>High Priority</span>
+                    <span>Due: 2026-12-25</span>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <!-- Task 5 -->
+                <li>
+                    <input type="checkbox" id="task5">
+                    <label for="task5">
+                        Revise Full Stack Development
+                    </label>
+
+                    <span>Medium Priority</span>
+                    <span>Due: 2026-12-26</span>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2027 My Daily Tasks. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
